@@ -22,7 +22,7 @@ const lessons = [
     title: "Dino, lies bitte!",
     description: "Lerne neue Wörter in dieser Deutschlektion.",
     icon: Book,
-    number: "02",
+    number: "03",
   },
  
 ];

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import {  ArrowUpRight, Rabbit , Club} from "lucide-react";
+import {  ArrowUpRight, Rabbit , Club, Book } from "lucide-react";
 import "./Home.css";
 
 const lessons = [
@@ -15,6 +15,13 @@ const lessons = [
     title: "Spielen wir Karten?",
     description: "Lerne neue Wörter in dieser Deutschlektion.",
     icon: Club,
+    number: "02",
+  },
+  {
+    slug: "dino-lies",
+    title: "Dino, lies bitte!",
+    description: "Lerne neue Wörter in dieser Deutschlektion.",
+    icon: Book,
     number: "02",
   },
  

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import {  ArrowUpRight, Rabbit , Club, Book } from "lucide-react";
+import {  ArrowUpRight, Rabbit , Club, Book , Snowflake} from "lucide-react";
 import "./Home.css";
 
 const lessons = [
@@ -24,7 +24,13 @@ const lessons = [
     icon: Book,
     number: "03",
   },
- 
+  {
+    slug: "schneemann",
+    title: "Das ist ein Schneemann",
+    description: "Lerne neue Wörter in dieser Deutschlektion.",
+    icon: Snowflake,
+    number: "04",
+  }
 ];
 
 function Home() {

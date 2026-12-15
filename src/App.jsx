@@ -6,6 +6,7 @@ import Home from './components/Home/Home'
 import Hase from './components/Hase/Hase'
 import Spiele from './components/Spiele/Spiele'
 import Dino from './components/Dino/Dino'
+import Schneemann from './components/Schneemann/Schneemann'
 function App() {
 
   return (
@@ -15,6 +16,7 @@ function App() {
          <Route path="/wo-ist-mein-hase" element={<Hase />} />
          <Route path="/spiele" element={<Spiele />} />
                   <Route path="/dino-lies" element={<Dino/>} />
+                  <Route path="/schneemann" element={<Schneemann/>} />
 
       </Route>
     </Routes>
